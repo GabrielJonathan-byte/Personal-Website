@@ -1,0 +1,10 @@
+.dungeon { padding-top: 4rem; text-align: center; background: var(--night); }
+.dungeon h2 { font-size: clamp(1.8rem, 5vw, 3rem); }
+.dungeon em { font-style: normal; color: var(--pink); }
+.dungeon p { padding: 1rem 6vw; }
+.dungeon canvas { display: block; width: 100%; max-width: 75rem; margin: 0 auto; image-rendering: pixelated; }
+
+.traits { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.2rem; text-align: left; }
+.traits li { padding: 1.2rem; background: #22123d; border-left: 6px solid var(--pink); box-shadow: 6px 6px 0 #000; }
+.traits li:nth-child(even) { border-color: var(--sky); }
+.traits h3 { font-size: 1.1rem; margin-bottom: .4rem; }
