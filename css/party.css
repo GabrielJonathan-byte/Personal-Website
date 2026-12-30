@@ -1,0 +1,12 @@
+.party { padding: 3rem 0; overflow: hidden; }
+.track { display: flex; width: max-content; transform: rotate(-2deg); animation: slide 40s linear infinite; }
+.track canvas { width: 6rem; height: 6rem; margin: .4rem; image-rendering: pixelated; border: 3px solid #5b3f91; }
+.track.reverse { animation-direction: reverse; }
+@keyframes slide { to { translate: -50% 0; } }
+
+.stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 2.5rem; }
+.stats b { display: block; font: 700 3.5rem var(--title); color: var(--sky); }
+
+@media (prefers-reduced-motion: reduce) {
+  .track { animation: none; }
+}
