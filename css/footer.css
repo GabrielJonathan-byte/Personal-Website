@@ -2,4 +2,3 @@
 .ghost { font: 700 clamp(3.5rem, 14vw, 9rem)/.9 var(--title); color: #3b2a5c; margin-bottom: -1rem; }
 .footer h2 { position: relative; margin-bottom: 1.5rem; color: var(--pink); }
 .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.2rem; }
-.copybox { display: flex; justify-content: center; align-items: center; gap: 1rem; width: fit-content; max-width: 100%; margin: 1.5rem auto 0; padding: .6rem 1rem; background: rgba(30, 36, 60, .85); overflow-wrap: anywhere; }
