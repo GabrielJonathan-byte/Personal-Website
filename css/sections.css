@@ -5,3 +5,12 @@
 .about { display: flex; flex-wrap: wrap; align-items: center; gap: 2.5rem; text-align: left; }
 .about img { width: min(16rem, 100%); height: auto; margin: 0 auto; border: 6px solid var(--lilac); box-shadow: 12px 12px 0 #000; }
 .about div { flex: 1 1 18rem; }
+
+.inventory { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+.inventory li { width: 10.5rem; padding: 1.2rem .8rem; background: #22123d; border: 3px solid #5b3f91; }
+.inventory li:hover { border-color: var(--pink); }
+.inventory b { display: block; font-size: 2.2rem; }
+
+.scroll { list-style: none; display: grid; gap: 1.5rem; padding: 2rem; background: var(--sand); color: #2b1405; border-block: 1rem solid #7a4a28; text-align: left; }
+.scroll li { border-bottom: 3px dashed #7a4a28; padding-bottom: 1rem; }
+.scroll li:last-child { border: 0; padding: 0; }
