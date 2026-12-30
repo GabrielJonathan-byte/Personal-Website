@@ -1,4 +1,4 @@
-.ribbon { background: #3a1d5c; color: var(--pink); white-space: nowrap; overflow: hidden; padding: .4rem; transform: rotate(-1.5deg) scale(1.02); text-align: center; }
+.ribbon { background: #3a1d5c; color: var(--pink); white-space: nowrap; overflow: hidden; padding: .4rem; text-align: center; }
 .section { max-width: 60rem; margin: 0 auto; padding: 5rem 6vw; text-align: center; }
 .section h2 { font-size: clamp(1.8rem, 5vw, 3rem); margin-bottom: 1.5rem; }
 .section em { font-style: normal; color: var(--pink); }

@@ -1,4 +1,4 @@
-// Copy the GitHub profile link from the hero box.
+// Copy the GitHub profile link from the contact section.
 const copyButton = document.getElementById("copy");
 
 copyButton.addEventListener("click", async () => {
