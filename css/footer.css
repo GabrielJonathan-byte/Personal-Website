@@ -1,0 +1,4 @@
+.footer { padding: 4rem 4vw; text-align: center; background: linear-gradient(var(--plum), var(--night)); }
+.ghost { font: 700 clamp(3.5rem, 14vw, 9rem)/.9 var(--title); color: #3b2a5c; margin-bottom: -1rem; }
+.footer h2 { position: relative; margin-bottom: 1.5rem; color: var(--pink); }
+.links { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.2rem; }
