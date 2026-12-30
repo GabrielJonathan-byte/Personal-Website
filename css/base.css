@@ -1,0 +1,19 @@
+:root {
+  --night: #04040f;
+  --plum: #170c2c;
+  --sky: #6cc4ff;
+  --pink: #ff5fa2;
+  --lilac: #a98bff;
+  --sand: #c98f5a;
+  --white: #fff;
+  --title: "Silkscreen", monospace;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
+body { background: var(--plum); color: var(--white); font: 1.1rem/1.6 "Pixelify Sans", monospace; }
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+h1, h2, h3, .logo { font-family: var(--title); line-height: 1.15; }
+:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
+.btn { display: inline-block; padding: .5rem 1.2rem; background: var(--sky); color: var(--night); border: 0; font: inherit; cursor: pointer; box-shadow: 4px 4px 0 #000; }
+.btn:active { transform: translate(4px, 4px); box-shadow: none; }
