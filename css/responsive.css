@@ -1,0 +1,10 @@
+@media (max-width: 760px) {
+  .nav nav a:not(.btn) { display: none; }
+  .hero .stars { position: relative; inset: auto; }
+  .stars.left { margin-top: auto; }
+  .arrows { display: none; }
+  .copybox { margin-top: 1rem; font-size: .9rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
